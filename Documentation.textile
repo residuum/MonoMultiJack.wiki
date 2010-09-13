@@ -1,4 +1,3 @@
 * "Jackd":http://jackaudio.org/files/docs/html/index.html
 * "Mono":http://www.go-mono.com/docs/
 * "GTK+":http://library.gnome.org/devel/gtk/stable/
-* "QJackCTL":http://qjackctl.sourceforge.net/
