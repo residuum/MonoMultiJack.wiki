@@ -1,3 +1,4 @@
+* MIT style license
 * pre-alpha
 * Mono / GTK#
 * developped with monodevelop 2.1, Debian squeeze
