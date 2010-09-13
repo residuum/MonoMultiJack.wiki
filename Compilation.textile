@@ -1,0 +1,13 @@
+You need the automake tools installed, and you need to fulfill the following dependencies:
+
+* libjack0 (>=0.118)
+* gawk
+* gmcs
+* pkg-config (>= 0.9.0)
+* gtk-sharp (2.0)
+* glib-sharp (2.0)
+* glade-sharp (2.0)
+
+To generate run
+<pre>./autogen.sh && ./configure && make</pre>
+in the root folder. The files are in subfolder <pre>MonoMultiJack/bin/Release/</pre>
