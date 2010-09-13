@@ -1,5 +1,5 @@
 * -stop all applications and jackd via menue- done
-* update app buttons when adding / removing applications via config dialog, so the user should not wait until restart
+* -update app buttons when adding / removing applications via config dialog, so the user should not wait until restart- done
 * bindings for libjack0
 * graphical area to maintain audio connections similar to QJackCTL
 * -Icon for running Jackd- done (via statusbar)
