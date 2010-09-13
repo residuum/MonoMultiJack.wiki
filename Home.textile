@@ -4,6 +4,8 @@
 * needs writing enabled on ~/ for the user to save the .monomultijack.xml configuration file
 
 * Missing Features:
+** stop all applictions and jackd via menue
+** update app buttons when adding / removing applications via config dialog, so the user should not wait until restart
 ** bindings for libjack0
 ** graphical area to maintain audio connections similar to QJackCTL
 
