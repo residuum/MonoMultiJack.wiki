@@ -4,4 +4,4 @@
 * -build script- done (Autotools)
 * bindings for libjack0
 * graphical area to maintain audio connections similar to QJackCTL
-* hook up with running jackd process
+* -hook up with running jackd process- done
