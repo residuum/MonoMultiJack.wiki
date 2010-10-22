@@ -2,6 +2,7 @@
 * -update app buttons when adding / removing applications via config dialog, so the user should not wait until restart- done
 * -Icon for running Jackd- done (via statusbar)
 * -build script- done (Autotools)
+* real build script with check for required libs
 * bindings for libjack0
 * bindings for alsa-midi
 * graphical area to maintain audio connections similar to QJackCTL
