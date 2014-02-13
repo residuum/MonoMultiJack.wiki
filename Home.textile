@@ -1,7 +1,2 @@
 * MIT style license
-* pre-alpha
 * Mono / GTK#
-* developped with monodevelop 2.4, Debian squeeze
-* needs writing enabled on ~/ for the user to save the .monomultijack.xml configuration file
-
-* -reading configuration file is not possible with the version in git, because the folder Configuration was excluded by git and a tragic "git clean -f -d" incident.- done
