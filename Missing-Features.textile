@@ -4,6 +4,6 @@
 * -build script- done (Autotools)
 * real build script with check for required libs
 * -bindings for libjack0- done
-* bindings for alsa-midi
+* -bindings for alsa midi- done
 * -graphical area to maintain audio connections similar to QJackCTL-
 * -hook up with running jackd process- done
